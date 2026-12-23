@@ -1,0 +1,47 @@
+{
+  "name": "paper-scout",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Firefox extension: new papers from your journals, a highlighting reader, local search and Obsidian notes",
+  "license": "MIT",
+  "homepage": "https://github.com/GOGHSY/paper-scout",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GOGHSY/paper-scout.git"
+  },
+  "bugs": "https://github.com/GOGHSY/paper-scout/issues",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "package": "node scripts/build.mjs --package",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "lint:extension": "web-ext lint --source-dir dist",
+    "test": "node --test test/unit.test.mjs test/install.test.mjs",
+    "test:live": "node --test test/live.test.mjs",
+    "check": "sh scripts/check.sh",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "d3-force": "^3.0.1",
+    "lucide": "^1.96.0",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "esbuild": "^0.28.2",
+    "eslint": "^9.39.5",
+    "fake-indexeddb": "^6.2.9",
+    "geckodriver": "^8.0.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "selenium-webdriver": "^4.55.0",
+    "web-ext": "^10.10.0"
+  }
+}

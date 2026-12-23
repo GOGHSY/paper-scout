@@ -1,0 +1,206 @@
+{
+  "note": "Real papers for the README screenshots. All are CC BY 4.0, by the authors listed. Metadata from Crossref and arXiv.",
+  "papers": [
+    {
+      "id": "arxiv:2401.18059",
+      "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+      "authors": [
+        "Parth Sarthi",
+        "Salman Abdullah",
+        "Aditi Tuli",
+        "Shubh Khanna",
+        "Anna Goldie",
+        "Christopher D. Manning"
+      ],
+      "journal": "arXiv",
+      "date": "2024-01-31",
+      "abstract": "Retrieval-augmented language models can better adapt to changes in world state and incorporate long-tail knowledge. However, most existing methods retrieve only short contiguous chunks from a retrieval corpus, limiting holistic understanding of the overall document context. We introduce the novel approach of recursively embedding, clustering, and summarizing chunks of text, constructing a tree with differing levels of summarization from the bottom up. At inference time, our RAPTOR model retrieves from this tree, integrating information across lengthy documents at different levels of abstraction. Controlled experiments show that retrieval with recursive summaries offers significant improvements over traditional retrieval-augmented LMs on several tasks. On question-answering tasks that involve complex, multi-step reasoning, we show state-of-the-art results; for example, by coupling RAPTOR retrieval with the use of GPT-4, we can improve the best performance on the QuALITY benchmark by 20% in absolute accuracy.",
+      "url": "https://arxiv.org/abs/2401.18059",
+      "pdfUrl": "https://arxiv.org/pdf/2401.18059",
+      "status": "saved",
+      "oaId": "10.48550/arxiv.2401.18059",
+      "refs": []
+    },
+    {
+      "id": "arxiv:2310.11511",
+      "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "authors": ["Akari Asai", "Zeqiu Wu", "Yizhong Wang", "Avirup Sil", "Hannaneh Hajishirzi"],
+      "journal": "arXiv",
+      "date": "2023-10-17",
+      "abstract": "Despite their remarkable capabilities, large language models (LLMs) often produce responses containing factual inaccuracies due to their sole reliance on the parametric knowledge they encapsulate. Retrieval-Augmented Generation (RAG), an ad hoc approach that augments LMs with retrieval of relevant knowledge, decreases such issues. However, indiscriminately retrieving and incorporating a fixed number of retrieved passages, regardless of whether retrieval is necessary, or passages are relevant, diminishes LM versatility or can lead to unhelpful response generation. We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (Self-RAG) that enhances an LM's quality and factuality through retrieval and self-reflection. Our framework trains a single arbitrary LM that adaptively retrieves passages on-demand, and generates and reflects on retrieved passages and its own generations using special tokens, called reflection tokens. Generating reflection tokens makes the LM controllable during the inference phase, enabling it to tailor its behavior to diverse task requirements. Experiments show that Self-RAG (7B and 13B parameters) significantly outperforms state-of-the-art LLMs and retrieval-augmented models on a diverse set of tasks. Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+      "url": "https://arxiv.org/abs/2310.11511",
+      "pdfUrl": "https://arxiv.org/pdf/2310.11511",
+      "status": "reading",
+      "oaId": "10.48550/arxiv.2310.11511",
+      "refs": []
+    },
+    {
+      "id": "arxiv:2404.16130",
+      "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+      "authors": ["Darren Edge", "Ha Trinh", "Newman Cheng", "Joshua Bradley", "Alex Chao", "Apurva Mody"],
+      "journal": "arXiv",
+      "date": "2024-04-24",
+      "abstract": "The use of retrieval-augmented generation (RAG) to retrieve relevant information from an external knowledge source enables large language models (LLMs) to answer questions over private and/or previously unseen document collections. However, RAG fails on global questions directed at an entire text corpus, such as \"What are the main themes in the dataset?\", since this is inherently a query-focused summarization (QFS) task, rather than an explicit retrieval task. Prior QFS methods, meanwhile, do not scale to the quantities of text indexed by typical RAG systems. To combine the strengths of these contrasting methods, we propose GraphRAG, a graph-based approach to question answering over private text corpora that scales with both the generality of user questions and the quantity of source text. Our approach uses an LLM to build a graph index in two stages: first, to derive an entity knowledge graph from the source documents, then to pregenerate community summaries for all groups of closely related entities. Given a question, each community summary is used to generate a partial response, before all partial responses are again summarized in a final response to the user. For a class of global sensemaking questions over datasets in the 1 million token range, we show that GraphRAG leads to substantial improvements over a conventional RAG baseline for both the comprehensiveness and diversity of generated answers.",
+      "url": "https://arxiv.org/abs/2404.16130",
+      "pdfUrl": "https://arxiv.org/pdf/2404.16130",
+      "status": "saved",
+      "oaId": "10.48550/arxiv.2404.16130",
+      "refs": []
+    },
+    {
+      "id": "doi:10.1038/s41586-026-10549-w",
+      "doi": "10.1038/s41586-026-10549-w",
+      "title": "Evaluating large language models for accuracy incentivizes hallucinations",
+      "authors": ["Adam Tauman Kalai", "Ofir Nachum", "Santosh S. Vempala", "Edwin Zhang"],
+      "journal": "Nature",
+      "date": "2026-04-22",
+      "abstract": "Large language models sometimes produce confident, plausible falsehoods (‘hallucinations’), limiting their reliability. Previous work has offered numerous explanations and effective mitigations such as retrieval and tool use, consistency-based self-verification and reinforcement learning from human feedback. Nonetheless, the problem persists even in state-of-the-art language models. Here we show how next-word prediction and accuracy-based evaluations inadvertently reward unwarranted guessing. Initially, next-word pretraining creates statistical pressure towards hallucination even with idealized error-free data: using learning theory, we show that facts lacking repeated support in training data (such as one-off details) yield unavoidable errors, whereas recurring regularities (such as grammar) do not. Subsequent training stages aim to correct such errors. However, dominant headline metrics such as accuracy systematically reward guessing over admitting uncertainty. To align incentives, we suggest two additions to the classic approach of adding error penalties to evaluations to control abstention. First, we propose ‘open rubric’ evaluations that explicitly state how errors are penalized (if at all), which test whether a model modulates its abstentions to stated stakes while optimizing accuracy. Second, as hallucination-specific benchmarks rarely make leaderboards, we suggest using open-rubric variants of existing evaluations, to reverse their guessing incentives. Reframing hallucination as an incentive problem opens a practical path towards more reliable language models.",
+      "url": "https://doi.org/10.1038/s41586-026-10549-w",
+      "status": "saved",
+      "oaId": "10.1038/s41586-026-10549-w",
+      "refs": ["10.52202/068431-2011", "10.52202/079017-3018"]
+    },
+    {
+      "id": "doi:10.7554/elife.101204",
+      "doi": "10.7554/elife.101204",
+      "title": "Larger language models better align with neural representations of natural language",
+      "authors": [
+        "Zhuoqiao Hong",
+        "Haocheng Wang",
+        "Zaid Zada",
+        "Harshvardhan Gazula",
+        "David Turner",
+        "Bobbi Aubrey"
+      ],
+      "journal": "eLife",
+      "date": "2026-09-16",
+      "abstract": "Recent research has used large language models (LLMs) to study the neural basis of naturalistic language processing in the human brain. LLMs have rapidly grown in complexity, leading to improved language processing capabilities. Here, we utilized several families of transformer-based LLMs to investigate the relationship between model size and their ability to capture linguistic information in the human brain. Crucially, a subset of LLMs were trained on a fixed training set, enabling us to dissociate model size from architecture and training set size. We used electrocorticography (ECoG) to measure neural activity in epilepsy patients while they listened to a 30 min naturalistic audio story. We fit electrode-wise encoding models using contextual embeddings extracted from each hidden layer of the LLMs to predict word-level neural signals. In line with prior work, we found that larger LLMs better capture the structure of natural language and better predict neural activity. We also found a logarithmic relationship where the encoding performance peaks in relatively earlier layers as model size increases. We also observed variations in the best-performing layer across different brain regions, corresponding to an organized language processing hierarchy.",
+      "url": "https://doi.org/10.7554/elife.101204",
+      "status": "saved",
+      "oaId": "10.7554/elife.101204",
+      "refs": [
+        "10.1073/pnas.1907367117",
+        "10.1073/pnas.2105646118",
+        "10.1080/23273798.2018.1499946",
+        "10.3115/v1/d14-1162"
+      ]
+    },
+    {
+      "id": "doi:10.1038/s41467-026-68603-0",
+      "doi": "10.1038/s41467-026-68603-0",
+      "title": "The mosaic memory of large language models",
+      "authors": ["Igor Shilov", "Matthieu Meeus", "Yves-Alexandre de Montjoye"],
+      "journal": "Nature Communications",
+      "date": "2026-01-29",
+      "abstract": "As Large Language Models (LLMs) become widely adopted, understanding how they learn from, and memorize, training data becomes crucial. Memorization in LLMs is widely assumed to only occur as a result of sequences being repeated in the training data. Instead, we show that LLMs memorize by assembling information from similar sequences, a phenomenon we call mosaic memory. We show major LLMs to exhibit mosaic memory, with fuzzy duplicates contributing to memorization as much as 0.8 of an exact duplicate and even heavily modified sequences contributing substantially to memorization. Despite models displaying significant reasoning capabilities, we somewhat surprisingly show memorization to be predominantly syntactic rather than semantic. We finally show fuzzy duplicates to be ubiquitous in real-world data, untouched by deduplication techniques. In this work, we show memorization to be a complex, mosaic process, with real-world implications for privacy, confidentiality, model utility and evaluation.",
+      "url": "https://doi.org/10.1038/s41467-026-68603-0",
+      "status": "reading",
+      "oaId": "10.1038/s41467-026-68603-0",
+      "refs": []
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0347328",
+      "doi": "10.1371/journal.pone.0347328",
+      "title": "Propensity to trust in Large Language Models",
+      "authors": ["Alice Plebe"],
+      "journal": "PLOS One",
+      "date": "2026-05-06",
+      "abstract": "Trust is central to collaborative settings in which large language models (LLMs) are increasingly deployed. Yet little is known about whether LLMs exhibit a propensity to trust (PTT): a baseline tendency to extend or withhold trust that remains relatively stable across contexts. We investigate PTT in nineteen LLMs using two complementary approaches: a psychological self-report scale adapted from human research and a linguistic simulation framework designed to elicit trust-related decisions in context. While the questionnaire produces uniformly high PTT across models—likely reflecting social-alignment objectives and sycophantic response patterns—the simulation framework uncovers substantial, systematic differences in how models entrust others. Our simulations show that trust behavior is governed by the interaction between a baseline tendency to delegate and a model’s capacity to integrate cues about trustworthiness. More capable models, such as GPT-4o-mini, use such cues to adjust their decisions, allowing competence signals to modulate baseline tendencies. By contrast, other models, such as Llama-2-7B, exhibit stable delegation patterns that are largely insensitive to task-specific evidence, leading to systematic over-entrustment. These results show that performance depends not on baseline tendencies alone, but on how they are modulated by alignment-sensitive information. Ablation studies show that task-specific memory mechanisms enable models to better integrate trustworthiness cues, improving the calibration of delegation decisions. More generally, our findings show that questionnaire-based measures cannot disentangle baseline tendencies from context-sensitive adjustment, whereas behavioral simulations make this distinction observable.",
+      "url": "https://doi.org/10.1371/journal.pone.0347328",
+      "status": "done",
+      "oaId": "10.1371/journal.pone.0347328",
+      "refs": ["10.52202/068431-2011"]
+    },
+    {
+      "id": "doi:10.1038/s41586-026-11111-4",
+      "doi": "10.1038/s41586-026-11111-4",
+      "title": "Retrofitting language models to operate over bytes",
+      "authors": [
+        "Benjamin Minixhofer",
+        "Tyler Murray",
+        "Tomasz Limisiewicz",
+        "Anna Korhonen",
+        "Luke Zettlemoyer",
+        "Noah A. Smith"
+      ],
+      "journal": "Nature",
+      "date": "2026-10-07",
+      "abstract": "Recent advances in artificial intelligence (AI) have largely been driven by large language models, deep neural networks that operate over discrete units called tokens. To represent text, most large language models use words or word fragments as the tokens, known as subword tokenization. Subword tokenization obscures fine-grained information, which is problematic, especially for scientific data—such as computer code or biological sequences—where meaning depends on the individual characters or bytes. Models that instead operate directly on the byte encoding of text avoid these limitations, but until now they have lagged behind subword-based models in performance. Here we introduce a general method for creating byte-level large language models through byteification that approach the capabilities of subword-based systems. We use a two-stage conversion procedure to retrofit existing subword-based models into byte-level models with minimal extra training. The resulting models outperform earlier byte-level approaches and excel on character-level reasoning tasks, achieving practical inference speeds by efficiently processing byte-level information and adaptability by reusing the existing ecosystem around the source large language model. Our results remove a long-standing performance barrier to end-to-end byte-level language modelling, demonstrating that models operating on raw text encodings can scale competitively while offering advantages in domains requiring fine-grained textual understanding.",
+      "url": "https://doi.org/10.1038/s41586-026-11111-4",
+      "status": "saved",
+      "oaId": "10.1038/s41586-026-11111-4",
+      "refs": ["10.1038/s41586-025-09422-z", "10.48550/arxiv.2110.14168", "10.48550/arxiv.2407.21783"]
+    },
+    {
+      "id": "doi:10.1038/s41586-026-10319-8",
+      "doi": "10.1038/s41586-026-10319-8",
+      "title": "Language models transmit behavioural traits through hidden signals in data",
+      "authors": [
+        "Alex Cloud",
+        "Minh Le",
+        "James Chua",
+        "Jan Betley",
+        "Anna Sztyber-Betley",
+        "Sören Mindermann"
+      ],
+      "journal": "Nature",
+      "date": "2026-04-15",
+      "abstract": "Large language models (LLMs) are increasingly used to generate data to train improved models, but it remains unclear what properties are transmitted in this model distillation. Here we show that distillation can lead to subliminal learning—the transmission of behavioural traits through semantically unrelated data. In our main experiments, a ‘teacher’ model with some trait T (such as disproportionately generating responses favouring owls or showing broad misaligned behaviour) generates datasets consisting solely of number sequences. Remarkably, a ‘student’ model trained on these data learns T, even when references to T are rigorously removed. More realistically, we observe the same effect when the teacher generates math reasoning traces or code. The effect occurs only when the teacher and student have the same (or behaviourally matched) base models. To help explain this, we prove a theoretical result showing that subliminal learning arises in neural networks under broad conditions and demonstrate it in a simple multilayer perceptron (MLP) classifier. As artificial intelligence systems are increasingly trained on the outputs of one another, they may inherit properties not visible in the data. Safety evaluations may therefore need to examine not just behaviour, but the origins of models and training data and the processes used to create them.",
+      "url": "https://doi.org/10.1038/s41586-026-10319-8",
+      "status": "new",
+      "oaId": "10.1038/s41586-026-10319-8",
+      "refs": [
+        "10.1038/s41586-025-09422-z",
+        "10.48550/arxiv.2110.14168",
+        "10.48550/arxiv.2407.21783",
+        "10.52202/079017-3018"
+      ]
+    },
+    {
+      "id": "doi:10.7554/elife.108442",
+      "doi": "10.7554/elife.108442",
+      "title": "Large language models poorly capture how word order shapes representations of sentence meaning in the human brain",
+      "authors": ["James Fodor", "Carsten Murawski", "Shinsuke Suzuki"],
+      "journal": "eLife",
+      "date": "2026-10-23",
+      "abstract": "Large language models based on the transformer architecture are now capable of producing human-like language. But do they encode and process linguistic meaning in a human-like way? Here, we address this question by analysing 7T fMRI data from 30 participants reading 108 sentences each. These sentences are carefully designed to disentangle sentence structure from word meaning, thereby testing whether transformer representations of sentence meaning resemble those formed by the brain. Using representational similarity analysis, we compared representations from eight transformers and eleven other semantic models to brain activity in language regions of interest. We found that while transformer models match brain representations better than models that completely ignore word order, all transformers poorly match human brain representations of sentences that require sensitivity to structural relations such as semantic roles (who did what to whom). Further, transformers were significantly inferior to models explicitly designed to encode the structural relations between words. Our results provide insight into the nature of sentence representation in the brain, highlighting the critical role of sentence structure. They also cast doubt on the claim that transformers represent sentence meaning similarly to the human brain.",
+      "url": "https://doi.org/10.7554/elife.108442",
+      "status": "new",
+      "oaId": "10.7554/elife.108442",
+      "refs": [
+        "10.1073/pnas.1907367117",
+        "10.1073/pnas.2105646118",
+        "10.1080/23273798.2018.1499946",
+        "10.3115/v1/d14-1162",
+        "10.48550/arxiv.2407.21783",
+        "10.52202/068431-2011"
+      ]
+    },
+    {
+      "id": "doi:10.1038/s41467-026-74949-2",
+      "doi": "10.1038/s41467-026-74949-2",
+      "title": "Discovering heuristics in a complex SAT solver with large language models",
+      "authors": ["Yiwen Sun", "Furong Ye", "Zhihan Chen", "Ke Wei", "Shaowei Cai"],
+      "journal": "Nature Communications",
+      "date": "2026-07-17",
+      "abstract": "The Satisfiability problem (SAT) is fundamental in computational complexity theory and has a wide range of industrial applications. Optimizing modern SAT solvers in real-world settings is quite challenging due to their intricate architectures. While automatic configuration frameworks have been developed, they rely on manually constrained search spaces. Here we develop AutoModSAT, a framework that uses large language models (LLMs) to automatically optimize SAT solvers. AutoModSAT combines an LLM-compatible modular solver design, unsupervised prompt optimization to diversify generated functions, and an efficient search procedure based on presearch strategy and a (1 + λ ) evolutionary algorithm. Extensive experiments across a wide range of datasets demonstrate that AutoModSAT achieves 40% performance improvement over the baseline solver and 30% improvement over the state-of-the-art solvers. Moreover, AutoModSAT also attains a notable speedup compared to the parameter-tuned alternatives of the state-of-the-art solvers over most of the test datasets. These results demonstrate the potential of LLM-guided heuristic discovery for optimizing complex SAT solvers.",
+      "url": "https://doi.org/10.1038/s41467-026-74949-2",
+      "status": "new",
+      "oaId": "10.1038/s41467-026-74949-2",
+      "refs": ["10.1038/s41586-025-09422-z"]
+    },
+    {
+      "id": "doi:10.1038/s41467-026-78406-y",
+      "doi": "10.1038/s41467-026-78406-y",
+      "title": "Predicting protein electrostatics with protein language models",
+      "authors": ["Mingzhe Shen", "Guy W. Dayhoff II", "Daniel Kortzak", "Jana Shen"],
+      "journal": "Nature Communications",
+      "date": "2026-10-24",
+      "abstract": "Ionization states are crucial to protein function, yet predicting their equilibrium constants remains challenging. Here we present KaML-ESMs, sequence-based neural networks built on the ESM protein language models and trained on the GAINES-augmented PKAD-3r dataset. KaML-ESM2/ESMC outperform alternative approaches across four benchmarks, achieving root-mean-square errors of about 0.5 units for Asp/Glu/His/Cys/Tyr/Lys residues in native proteins. Performance degrades on 89 buried engineered mutations lacking evolutionary support, revealing a limitation that supervised training may help overcome. These results suggest that protein sequence, through its evolutionary context, encodes not only structure and function but also, indirectly, electrostatic characteristics. Applying KaML-ESM2 to the entire human proteome, we show that predicted p K a values can identify functional sites and infer catalytic mechanisms. We offer KaML, a sequence-based p K a prediction platform supporting biological exploration, protein engineering, and biomolecular simulation. With further development, GAINES could provide a general framework for addressing data scarcity in machine learning.",
+      "url": "https://doi.org/10.1038/s41467-026-78406-y",
+      "status": "new",
+      "oaId": "10.1038/s41467-026-78406-y",
+      "refs": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+dist/
+node_modules/
+web-ext-artifacts/
+test/out/
+package-lock.json
+docs/images/

@@ -1,0 +1,25 @@
+# Pushing a tag such as v1.0.0 builds the extension and drafts a release with it.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - name: The tag and the manifest must agree
+        run: test "$GITHUB_REF_NAME" = "v$(node -p "require('./src/manifest.json').version")"
+      - run: npm run package
+      - run: gh release create "$GITHUB_REF_NAME" paper-scout.xpi --draft --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}
